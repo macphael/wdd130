@@ -255,6 +255,96 @@ button:focus-visible {
     text-align: center;
 }
 
+.two {
+    padding-top: 5px;
+    padding-left: 5px;
+}
+
+.three {
+    padding-left: 5px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 0;
+}
+
+.anti-hero {
+    margin-bottom: -10px;
+}
+
+.newsletter {
+    margin: 0;
+    gap: 0 0;
+    margin-left: -10px;
+}
+
+.info {
+    margin: 0;
+    gap: 0 0;
+    width: max-content;
+}
+
+.triplink {
+    font: var(--heading-font);
+    font-size: 2rem;
+    text-align: center;
+    background-color: var(--accent1-color);
+    color: var(--accent2-color);
+}
+
+.triplink a:link {
+    font: var(--heading-font);
+    font-size: 2rem;
+    text-align: center;
+    background-color: var(--accent1-color);   
+    color: var(--accent2-color);
+}
+
+.triplink a:active {
+    font: var(--heading-font);
+    font-size: 2rem;
+    text-align: center;
+    background-color: var(--accent1-color);   
+    color: var(--accent2-color);
+}
+
+.triplink {
+    font: var(--heading-font);
+    font-size: 2rem;
+    text-align: center;
+    background-color: var(--accent1-color);   
+    color: var(--accent2-color);
+}
+
+.triplink a:hover {
+    font: var(--heading-font);
+    font-size: 2rem;
+    text-align: center;
+    background-color: #ff0000;   
+    color: var(--accent2-color);
+    border-radius: 8px;
+    box-decoration-break: clone;
+}
+
+.triplink a {
+    font: var(--heading-font);
+    font-size: 2rem;
+    text-align: center;
+    background-color: var(--accent1-color);
+    color: var(--accent2-color);
+}
+
+.triplink a:hover {
+    font: var(--heading-font);
+    font-size: 2rem;
+    text-align: center;
+    background-color: #ff0000;   
+    color: var(--accent2-color);
+    border-radius: 8px;
+}
+
 .socialmedia {
     padding: 0;
     margin: 0;
