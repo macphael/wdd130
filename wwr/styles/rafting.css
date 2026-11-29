@@ -383,6 +383,7 @@ button:focus-visible {
 
 .noh {
     width: 0;
+    color: var(--accent1-color)
 }
 
 .socialmedia {
