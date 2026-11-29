@@ -266,7 +266,7 @@ button:focus-visible {
 
 .grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
     column-gap: 0;
 }
 
@@ -278,12 +278,17 @@ button:focus-visible {
     margin: 0;
     gap: 0 0;
     margin-left: -10px;
+    grid-column: 1/3;
+    padding: 0;
+    width: 100%;
 }
 
 .info {
     margin: 0;
     gap: 0 0;
-    width: max-content;
+    width: 100%;
+    padding: 0;
+    grid-column: 3/6;
 }
 
 .triplink {
@@ -310,14 +315,6 @@ button:focus-visible {
     color: var(--accent2-color);
 }
 
-.triplink {
-    font: var(--heading-font);
-    font-size: 2rem;
-    text-align: center;
-    background-color: var(--accent1-color);   
-    color: var(--accent2-color);
-}
-
 .triplink a:hover {
     font: var(--heading-font);
     font-size: 2rem;
@@ -328,21 +325,9 @@ button:focus-visible {
     box-decoration-break: clone;
 }
 
-.triplink a {
-    font: var(--heading-font);
-    font-size: 2rem;
-    text-align: center;
-    background-color: var(--accent1-color);
-    color: var(--accent2-color);
-}
-
-.triplink a:hover {
-    font: var(--heading-font);
-    font-size: 2rem;
-    text-align: center;
-    background-color: #ff0000;   
-    color: var(--accent2-color);
-    border-radius: 8px;
+.schedule {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
 }
 
 .socialmedia {
