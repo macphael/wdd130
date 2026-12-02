@@ -103,8 +103,9 @@ h1 {
 }
 
 .history img {
-    width: 50%;
-    height: auto;
+    width: 400px;
+    max-height: fit-content;
+    padding-top: 20px;
 }
 
 h2 {
@@ -116,7 +117,8 @@ h2 {
 
 .adventure {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    grid-template-columns: repeat(5, 1fr);
+    justify-content: center;
 }
 
 .adventure h2 {
@@ -125,7 +127,13 @@ h2 {
 
 .adventure img {
     width: 125px;
+    height: auto;
     padding: 5px;
+}
+
+.adventure figure {
+  margin: 0;
+  text-align: center;
 }
 
 .contact {
